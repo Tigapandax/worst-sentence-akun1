@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const MAX = 280;
 const ENTRY =
-  "Quick question: why does isAdmin check the user's first name, and how long has that been in prod?";
+  "Quick question: why does isAdmin check the user's first name, and which customers has that let in so far?";
 
 function validate(text: string): void {
   if (typeof text !== "string" || text.trim().length === 0) throw new Error("entry must be non-empty text");
